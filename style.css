@@ -1,0 +1,117 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    color: #fff;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+
+nav .menu{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 40%;
+}
+nav .menu p{
+    cursor: pointer;
+}
+nav .start{
+    background-color: #141414;
+    color: #fff;
+    border: 1px solid transparent;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-bottom: 25px;
+}
+
+.hero{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero h1{
+    font-size: 9rem;
+    text-shadow: 0 5px 10px #a7a7a790;
+    margin: 25px 0;
+}
+
+.hero .topics{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    gap: 30px;
+    margin: 25px 0;
+}
+
+.hero .topics p{
+    background-color: #141414;
+    padding: 10px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: background-color 0.5s ease-in-out;
+}
+.hero .topics p:hover{
+    background-color: #fa460a;
+}
+
+.hero .details{
+    display: flex;
+    margin-top: 25px;
+    justify-content: space-evenly;
+    gap: 20px;
+    width: 100%;
+    padding: 0 50px;
+}
+
+.left, .center, .right{
+    background-color: #141414;
+    display: flex;
+    flex-direction: column;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.left img, .center img, .right img{
+    border-radius: 30px;
+    height: 80%;
+}
+.post{
+    padding: 30px 20px;
+}
+
+.post .pill{
+    background-color: #541d08;
+    color: #e6916a;
+    width: fit-content;
+    padding: 5px 15px;
+    border-radius: 20px;
+}
+
+.post h5{
+    font-size: 1.8rem;
+    margin: 20px 0;
+    font-weight: 500;
+}
+
+.post .date{
+    color: #636363;
+    font-weight: 700;
+}
